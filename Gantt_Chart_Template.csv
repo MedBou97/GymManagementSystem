@@ -1,0 +1,10 @@
+TaskID,TaskName,Owner,StartDate,EndDate,DurationDays,Dependency,ProgressPercent,Milestone
+T1,Planlama ve kapsam netlestirme,Abdullah,2026-05-06,2026-05-07,2,,100,M1
+T2,Fizibilite yazimi,Abdullah,2026-05-08,2026-05-09,2,T1,100,M1
+T3,Gereksinim modelleme,Taha,2026-05-10,2026-05-13,4,T2,100,
+T4,OOA OOD diyagramlari,Faaiz,2026-05-12,2026-05-16,5,T3,100,M2
+T5,Gerceklestirme dokumantasyonu,Muntaha,2026-05-14,2026-05-20,7,T4,85,
+T6,Birim testlerinin yazimi,Tum Grup,2026-05-18,2026-05-23,6,T5,60,M3
+T7,Risk ve yonetim ciktisi finalizasyonu,Abdullah,2026-05-21,2026-05-23,3,T6,50,
+T8,Rapor birlestirme ve son kontrol,Tum Grup,2026-05-24,2026-05-25,2,T7,0,
+T9,Final teslim,Tum Grup,2026-05-26,2026-05-26,1,T8,0,M4
